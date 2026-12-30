@@ -1,0 +1,17 @@
+{
+  "project": "Multi-Task QSPR Prediction Platform",
+  "random_state": 42,
+  "targets": [
+    "LogS",
+    "LogD",
+    "Hydration_Free_Energy"
+  ],
+  "loaded_datasets": [
+    "ESOL",
+    "FreeSolv",
+    "Lipophilicity"
+  ],
+  "load_errors": {},
+  "python": "3.13.18",
+  "device": "cpu"
+}
